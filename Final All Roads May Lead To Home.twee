@@ -1,0 +1,764 @@
+:: StoryTitle
+All Roads May Lead To Home
+
+
+:: StoryData
+{
+  "ifid": "27305DE2-2572-44B2-AB5D-70AD43A42BD3",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Title",
+  "tag-colors": {
+    "Milk-the-cow": "red",
+    "back-to-bed": "red",
+    "Motorcycle": "red",
+    "too-smart-for-map": "red",
+    "East-Nevada": "red",
+    "Right-Crossroad": "red",
+    "Party-drink": "red",
+    "push-through": "red",
+    "keep-driving": "red",
+    "improvise-winch": "red",
+    "Leave-bud": "red",
+    "stop-and-sleep": "red",
+    "Fourth-gear": "red",
+    "bribe-officer": "red",
+    "pack-bags": "green",
+    "car": "green",
+    "lets-go": "green",
+    "not-that-educated": "green",
+    "north-oregon": "green",
+    "crossroad-left": "green",
+    "ugh-water": "green",
+    "wait-it-out": "green",
+    "stop-and-check": "green",
+    "call-for-farmers": "green",
+    "dehydration": "green",
+    "go-after-bud": "green",
+    "give-in-to-urge": "green",
+    "first-gear": "green",
+    "government-business": "green",
+    "bud-afterword": "yellow",
+    "sewell-afterword": "yellow",
+    "Home": "purple",
+    "TItle": "blue",
+    "Wife": "purple"
+  },
+  "zoom": 0.3
+}
+
+
+:: (print:_name) {"position":"2050,925","size":"100,100"}
+
+
+
+:: All Roads May Lead to Home [Home] {"position":"950,25","size":"100,100"}
+<audio src="https://freepd.com/music/Strength%20of%20the%20Titans.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 18))
+[ 
+ Your doctor job has been weighing you down recently. Why not do something crazy? 
+ 
+ A man in a gentleman’s club exclaimed loudly that these “automobiles” are a fad. ''“Playthings for the rich”'' but deep down you know he’s an idiot. You overhear him and rage fills you. These machines are no fad, nor a simple pastime or hobby. These are the future. A way to truly travel to your heart's content. The world will  be conquered in four wheels!  [[Your wife]] went home weeks earlier, and no real man takes this slight lightly.  What do you do?
+
+[[No, I'm going back to bed]]
+
+[[Start Packing your bags]]
+ 
+ ]
+
+
+:: Bribe the officer [bribe-officer] {"position":"1775,2850","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+You fix your collar, adjust your hat and attempt to turn on the charm. “If a certain monetary amount can go to a certain someone and a certain man's certain problem happens to go away, I think we can reach a certain agreement. Capisce?” The officer sneers at you. “What a dirty goombah” He hauls you out of the car by your collar and beats you to a pulp with a bully stick. That wasn’t quite the right move, you weren’t even Italian. An Anglo-yankee police man thinks all criminals are The Italians taking their jobs thanks to the giant Italian migration. 
+Ouch! You return home in shame, after a few days detained in a holding cell.
+[[All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: Bud the Bulldog [bud-afterword] {"position":"1775,3100","size":"100,100"}
+<audio src="https://freepd.com/music/Gotta%20Keep%20On%20Movin.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 14))
+[ Bud. The continent-conquering canine. This little fella was an indispensable part of the trip. A partner that lightened the mood, an attraction all to himself and capable of turning hostility into hospitality. And this came with love, Horatio loved the dog and brought it home with him. A dog now resting in a privileged manor, where days of hunger and fear are no longer a thing. He soon passed a few years later, buried in his goggles and collar. His final resting place showcasing the adventurer that he was.
+
+[[What happened to his old buddy Sam?->Sewell Crocker]]
+]
+
+
+:: Call for help from nearby farmers [call-for-farmers] {"position":"775,1775","size":"100,100"}
+<audio src="https://freepd.com/music/Burning%20Trapezoid%20of%20Fire.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXX==',31))
+[ A crowd of friendly farmers come to see what the problem is. Not much happens in this place, so they are eager to help. This is no problem they haven't seen before, either. You offer them somewhere around 5$ for their help. They wave your money away, insisiting you simply mention them when the news writes about you someday. They hitch their heavy draft horses to your cart and pull your Winston free. You thank them and are on your way to ''Iowa.''
+Corn is ripening in Iowa state leaving everything hot and muggy. For miles and miles and miles you drive, nothing but corn and mosquitos in sight. You are devastatingly thirsty as the corn sweats set in– a phenomenon where the corn expels so much water to the point where it affects people multiple states over. 
+
+As you come up on a blissfully empty field (not filled with corn) you see cows dotting the turnout. Milk. They have milk. You are so, so thirsty. Do you risk going up and milking the cow?
+
+[[Milk the cow]]
+[[Suffer through all-consuming dehydration]]
+ 
+   [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Iowa, 06/17/03]
+  ]]
+  ]
+
+
+:: Car [car] {"position":"150,325","size":"100,100"}
+<audio src="https://freepd.com/music/Patron%20Saint%20of%20Heists.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 16))
+[ Let's go! 
+A beautiful Winston caught your eye. A 1903 touring winston. She's just the right size, sutrdy and dependable. Her coat of black gloss paint shines in the sun and her wheels are beautifully polished chrome. You buy it for $2,500, no big deal. It can go up to 30 mph on flat land and give you 80 miles per tank. Now adventure awaits.
+
+[[Let's Go!]]
+ 
+  ]
+
+
+:: Crossroad Left [crossroad-left] {"position":"200,975","size":"100,100"}
+<audio src="https://freepd.com/music/Big%20Eyes.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 18))
+[ It's a little bumpy, with rocks and dead plants everywhere but your sturdy car carries you far along this trail. You gather your bearings and make your way to Idaho. With two states down and eight to go, the road looms ever longer before you. You decide to take a break and stop off at the bar to wet your whistle.
+
+The bartender offers you a selection of drinks.
+What strikes your fancy?
+
+
+[[Grab a drink and party!]]
+
+[[Ugh... water]]
+ [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Oregon, 06/05/03]
+  ]]
+  ]
+
+
+:: Crossroad Right [Right-Crossroad] {"position":"850,1075","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+This path literally takes you back around in a circle to California. Even despite all your smarts and medical knowledge, it doesn't really help you with direction. You throw a tantrum like a small child: screaming, kicking, throwing things...
+Crocker and Bud look at you with disdain and ditch you on the side of the road. 
+Walk back to start?
+[[All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: East to Nevada [East-Nevada] {"position":"725,875","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+What are you doing? Are you stupid? Trying to cross Nevada at summer's hottest peak? You don't have nearly enough supplies for this. Hawks circle overhead as the three of you burn and burn and burn. You take Bud out of the car and send him back the way you came in hopes that he will survive somehow. You and Crocker roll to a stop, too hot to continue driving and let the heat melt both of you into oblivion. Vultures circle and pick your bones clean until they lay white and scorched in the slowly rusting Winston beneath you.
+Take your skeleton back to start?
+[[You force your bones, one step at a time and head back->All Roads May Lead to Home]] 
+  ]
+
+
+:: FOURTH GEARRR [Fourth-gear] {"position":"1600,2650","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+You and Crocker go quickly enough but the mountain is not backing down. You do the best you can, slipping the clutch, higher horsepower, you try to overpower the mountain but alas smoke came from the engine, the clutch is now ground into dust and slips out of gear, sending you careening backwards into a, well, mountain of stone. With the car now broken down, you, Crocker and Bud now stand alone in the quickly darkening woods without coats or shoes. Nearly naked, and afraid.
+Oops. Restart?
+[[All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: First Gear [first-gear] {"position":"875,2625","size":"100,100"}
+<audio src="https://freepd.com/music/Video%20Game%20Blockbuster.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXX==',34))
+[ Slow and steady wins the race. You and Crocker slowly trek up, unloaded excess cargo, tools, spare tires, even Bud’s seat cushion, your heavy overcoats and boots. You manage to engage the clutch enough to not slip back down the mountain. In this incredible trial, you guys succeed up the mountain through grit, determination and patience. New York is closer than ever. <br>
+''Wow'' you’re in New York… state. The environment and the road seem similar to the ones you drove past in the few months of your journey, but towns are livelier. You see more and more automobiles. But in one county, a policeman comes over and stops you. He claims you need to have a ''“Motor permit''” Something you’ve never heard of. You showed him your Vermont ID and newspaper from the trip, but he still insisted on a Motor permit and detained you. Now in a county station, with bars seemingly in your future...  <br>
+What do you do to get out of this scenario?<br><br>
+[[I'm on government business]]
+[[Bribe the officer]] <br><br><br>
+    [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Upstate New York, 07/18/03]
+  ]]
+  ]
+
+
+:: Give in to the urge [give-in-to-urge] {"position":"950,2425","size":"100,100"}
+<audio src="https://freepd.com/music/Hit%20n%20Smash.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXX==',24))
+[ You decide to follow the instincts of your now addled mind and continue driving. Shockingly, nothing happens. You continue to Pennsylvania. Home never tasted any closer <br>
+You’re nearing the home stretch. Now in the original 13 colonies, the first capital is on the horizon, Philadelphia. But  between you and the City of Brotherly Love, is the Allegheny mountains. An unpaved way. Man vs Mountain, a story as old as time. As you trek this mountain, what gear do you use? <br><br>
+[[First Gear]]
+[[FOURTH GEARRR]] <br> <br> <br>
+    [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Pennsylvania, 07/14/03]
+  ]]
+  ]
+
+
+:: Go after Bud [go-after-bud] {"position":"925,2200","size":"100,100"}
+<audio src="https://freepd.com/music/Ice%20and%20Snow.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXX==',26))
+You realize that Bud has been one of your loyal companions since the start, and you put off the challenge of heading to Indiana. You set off to try and find him, locating him just before he heads to the deep end of the woods. You head to Indiana, rejuvenated, a little behind schedule but nevertheless you persist. <br>
+As you drive mile after mile after mile after mile through Indiana and Ohio, you and Crocker enter a fugue state. You start to drive erratically, swerving on and off the road. It starts to get dangerously dark but in your mad state you think it is a good idea to continue! Where has your sanity disappeared to? <br>
+[[Give in to the urge]]
+[[Stop and sleep]] <br>
+   [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Indianopolis, 06/28/03]
+  ]]
+
+
+:: Grab a drink and party! [Party-drink] {"position":"950,1225","size":"100,100"}
+drinking and driving is bad, duh, even back then. You crash your car into a tree and kill yourself and Crocker immediately. There were no crumple zones in 1903. The dog lives, though, and takes up residence with the local mountain lion.
+Restart?
+[[All Roads May Lead to Home]]
+
+
+:: HUD {"position":"2050,800","size":"100,100"}
+(if: (not ($visited contains $location)))[
+  (set: $visited to $visited + (a: $location))
+]
+
+(if: $showHUD)[
+|hud>[
+  <div id="hud">
+    <span class="where">[(print: $location)]</span>
+    <span class="next">[(if: $next != "")[Next: (print:$next)]]</span>
+
+    <div class="trail">
+      (for: each _name, ...$visited)[
+        (if: (passage-exists: _name))[
+          (link-goto: _name, _name)  /* dynamic link; no wiki-link brackets */
+        ](else:)[
+          <span class="pill">[(print:_name)]</span>
+        ]
+      ]
+    </div>
+
+    <label for="trailToggle" class="btn">Trail</label>
+    <input id="trailToggle" class="toggle" type="checkbox">
+
+    <div class="panel">
+      <h3>Trail Log</h3>
+      <div class="list">
+        (for: each _name, ...$visited)[
+          (if: (passage-exists: _name))[
+            (link-goto: _name, _name)
+          ](else:)[
+            <span class="pill">[(print:_name)]</span>
+          ]
+        ]
+      </div>
+    </div>
+  </div>
+]
+]
+
+
+
+:: I'm on government business [government-business] {"position":"1325,2800","size":"100,100"}
+<audio src="https://freepd.com/music/Ice%20and%20Snow.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'===XXXXXXXXX===',34))
+[ He accepts your explanation. Your charm and aura are befitting of the elite, winning him over. Government Business is vague enough and captures the young policeman’s imagination. He treats you with respect as he feels shame from even detaining you in the first place. You rejoin Crocker and Bud outside of the holding cell, feeling euphoric You guys are now on your way again. Bud is feeling the excitement at the prospect of the Journey’s end. Tears gather in your eyes as the smog of New York city hits your dry corneas (and tugs at your heartstrings). By jove, Yuou’ve done it. <br>
+''New York City''. <br>
+You made it. You did what no man has done before. A cross country trip spanning San Francisco all the way to New York has been conquered. You proved that cars are not weak, slow and unreliable. These are machines of the future. The next great leap in travel is in fact found in those automobiles that the naysayers call toys. More useful than a train and much faster than a horse, these are now proven to take man where their hearts desire. Though the celebration is small apart from the magazines and newspapers, what you’ve done is be a pioneer. A pioneer for human progress and see what happens when man and machine worked together. <br>
+But more than that, you have proven your toughness, intelligence and grit. The first man that has ever crossed the country in a car. With nothing but your wealth, mechanic, dog and trusty car, you’ve done the impossible. Traverse America on your own terms, meet villagers, see extraordinary sights, face countless perils, and make it through the other side,  you’ve done it all. History won’t forget you, Horatio Nelson. But more importantly, your wife meets you and pulls you into a loving embrace. Your “boyish folly” hath born fruit. A last adventure before spending your days with the woman who supported and worried for you every step of the journey. The embrace feels like a lifetime in waiting. She’ll be your foremost steward in preserving your legend, a supporter and believer, a true partner in every sense of the word. 
+<br> <br> <br>
+What happened to Crocker and Bud?
+[[Sewell Crocker]]
+[[Bud the Bulldog]] <br><br><br>
+    [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[New York City, 7/26/03]
+  ]]
+  ]
+
+
+:: I'm too smart for a map [too-smart-for-map] {"position":"650,625","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+(text-colour:blue)[You start out on your journey and quickly come to a fork in the road. With your adventurous spirit, you take the path less traveled. The road gets less and less road shaped and you end up ''barreling'' through some warning signs. You end up stuck in mud and debris not fifteen miles out. 
+oops.
+A quick sand? Really? I thought those were only in the cartoons.
+Save yourself from this embarassment please...]
+
+[[All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: Improvise a winch [improvise-winch] {"position":"1175,1775","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+This mud is not a match for your brains! Or so you think. Crocker ties a rope around a fence post, threads it through a rear wheel spoke, and slowly hand-cranks while you throttle. It seems to be working slowly… slowly… all of a sudden the rope snaps– it recoils and lashes Crocker across the throat. It crushes his larynx and though you are a doctor there is not nearly enough medicinal knowledge at this point in time to understand how to fix it. You killed a young, ambitious 20 year old because of your hubris.
+Return home in shame?
+[[All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: Keep Driving [keep-driving] {"position":"1075,1500","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+What does he know! He’s just a mechanic. You keep driving on with your head held high and your pride overwhelming. There’s a BANG and a shower of sparks- your engine has fallen out the bottom of your car and you’re miles from anything. You hitchhike and get picked up by a man named Alfred. A polite and courteous man and he offers to drive you. And as you go on your journey, a putrid smell is in the air. You are sitting on a suspicious red stain. And- is there a hand poking out from under the seat? You inquire about it. He makes a joke and kicks it away under the seat. As you drive into a small city the local police are on your tail– they stop Alfred’s car… and arrest you both for the muder of Hannah Knapp. Holy cow! You got in the car of serial killer, Alfred Knapp, responsible for the murder of 5 women.
+Return to start as a ghost?
+[[All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: Leave Bud [Leave-bud] {"position":"1325,2175","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+You decide that the dog is not worth it and in the next city you are so hated for leaving Bud that you are booed out of the city. No one will serve you and you are forced back onto the road. You don’t have nearly enough gas to make it to your final destination so you are forced to drive back home, defeated and broke.
+[[All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: Let's Go! [lets-go] {"position":"200,500","size":"100,100"}
+<audio src="https://freepd.com/music/Black%20Knight.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 22))
+[ ''''Okay, so you start off on your venture.
+You pack your provisions and your mechanic into the car as best you can. You don't have to worry about weight, a previous concern with horses.
+
+If you put too much weight in the horse-drawn vehicles then they simply wouldn't pull. Now you don't have to worry about a 1300 pound animal with a mind of its own. 
+
+Now, that being said'''','' you've got to find your way ''across the country somehow.
+
+Do you think you should bring a map to navigate and scour the outdoors with a tool at hand or rely on your wit, ,your toughness and your American know-how?''
+''
+[[I'm too smart for a map]]
+[[of course, I'm not that educated]]
+ 
+  ]
+
+
+:: Milk the cow [Milk-the-cow] {"position":"1250,1975","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+You go up to milk the cow but the local farmer comes at you yelling and screaming, holding a shotgun! But before he can even get near you the cow, with all of his 1500 pounds, steps on your head and crushes it like a watermelon. Oops.
+Restart?
+ 
+[[All Roads May Lead to Home]] 
+ 
+ ]
+
+
+:: Motorcycle [Motorcycle] {"position":"600,450","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+You test it out for a few miles and as you feel the wind in the breeze, the earth passing by, you run over a rock, and you’re sent flying. 
+''Your femur'' shoots through the barrier of your skin, severing your femoral artery in the process. You bleed out in less than five minutes, traumatizing Crocker in the process and leaving him a babbling idiot.
+He's now in jail, in line for the death penalty, framed for your ''//Murder//''
+
+
+[[Try Again->All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: No, I'm going back to bed [back-to-bed] {"position":"600,300","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.85)))(align:"===><===")
+[ 
+Hm. You can't even start the journey? 
+
+(text-color:red)+(text-size:2)+(text-rotate-z:18)[//''...Yikes...''//]
+
+Your wife is waiting for you on the other side of the country already. Do you think she married a little wimp? A little boy in a ''Man's'' body.  It's a miracle you even got a wife buddy. Try and keep her at least and go home in //''Style''//.
+
+Life without love is not worth living
+And no man like you deserves love
+Looks like you have to restart. ''Try again?''
+
+
+
+
+[[Yes ->All Roads May Lead to Home]] 
+
+
+
+ ]
+
+
+:: North to Oregon [north-oregon] {"position":"150,825","size":"100,100"}
+<audio src="https://freepd.com/music/Black%20Knight.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 22))
+[ 
+Amazing! Oregon is beautiful this time of year, nice and temperate under green trees that line the packed stone-dust road. 
+Uh oh- an obstacle blocks the main path. Some broken down wagon left here long ago was never moved. It's wheels are so rusted they seem to have melted into the ground. You certainly can't move it. Oh well, there are two offshoot roads, left or right.
+Which way do you choose?
+
+|choices>[
+  [[Crossroad Left]]
+  [[Crossroad Right]]
+]
+[(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Oregon, 06/03/03]
+  ]]
+
+ 
+  ]
+
+
+:: Push through [push-through] {"position":"1000,1350","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+The call of adventure waits for no man!! And you are the manliest of men! Unfortunately, even the manliest of men cannot stop a hydroplane. Your tires slip as you peel around a corner and you careen off a cliff!
+AHHHHHHHH...
+your screams carry all down the side of the mountain untiil they cut off with an abrupt stop.
+
+[[All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: Sewell Crocker [sewell-afterword] {"position":"900,3050","size":"100,100"}
+<audio src="https://freepd.com/music/Bass%20Meant%20Jazz.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 14))
+[ 
+Sewell Crocker was a ''talented mechanic.'' A pioneer in mechanics capable of maintaining and repairing gasoline engines. He was just 20 when he accepted the offer to accompany Dr. Jackson, and on the trip became not just a mechanic, but a partner. Though he was the one who kept the car moving in the wild lands of America, tending to her every needs, the Winston company [[unfortunately]] prioritized Nelson in giving credit. ]
+
+
+:: Start Packing your bags [pack-bags] {"position":"400,250","size":"100,100"}
+<audio src="https://freepd.com/music/Patron%20Saint%20of%20Heists.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 16))
+[ You've got to choose a vehicle for your journey! 
+This is what will need to take you all the way across country, through difficult terrain and all weathers, from sea to sea, from nobody to'' HISTORY. ''
+
+
+Let's choose between the two
+vehicle options of the time.
+
+
+[[Car]]
+[[Motorcycle]]
+  ]
+
+
+:: Stop and check [stop-and-check] {"position":"675,1550","size":"100,100"}
+<audio src="https://freepd.com/music/Magic%20in%20the%20Garden.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXX==',23))
+[ Phew! Good thing you stopped, the engine was about to make an unplanned exit. Your mechanic grabs his tools and secures the engine back where it should be. Now you can keep going to Nebraska, land of corn and beef.
+You, Sewell Crocker and Bud the Bulldog have been driving for hours across the flat Nebraska tundra. The Winston automobile’s rear wheels suddenly sink into a ''buffalo wallow'', a mud pit nearly two feet deep. The engine stalls. The nearest farmhouse is a mile away, and a thunderstorm is moving in. What do you do?
+[[Call for help from nearby farmers]]
+[[Improvise a winch]]
+
+  [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Nebraska, 06/14/03]
+  ]]
+ 
+  ]
+
+
+:: Stop and sleep [stop-and-sleep] {"position":"1450,2400","size":"100,100"}
+(enchant:?passage,(text-colour:#242424)+(bg:(hsl:0,0.1538,0.949,0.45)))(align:"===><===")
+[ 
+Something in your sane mind tells you to stop (or so you think), you are exhausted and cannot possibly keep driving. You pull over to the side of the dirt road to sleep in your open car. A band of highwaymen sneak up on you while you sleep. You sleep unawares as they steal every shiny piece of metal and food they can possibly pry off or stuff in their pockets. You wake up to no supplies, no tires, no engine, no gas– they even took Bud with them. Hopeless, you give up.
+Nice job, losers.
+Restart?
+[[All Roads May Lead to Home]] 
+ 
+  ]
+
+
+:: StoryInit {"position":"2025,375","size":"100,100"}
+
+
+
+:: StoryMenu {"position":"1300,225","size":"100,100"}
+<audio src="https://freepd.com/music/Gothamlicious.mp3" autoplay loop></audio>
+<p style="color: yellow;">(Debug: StoryMenu loaded)</p>
+
+
+
+:: Suffer through all-consuming dehydration [dehydration] {"position":"975,2000","size":"100,100"}
+<audio src="https://freepd.com/music/Action%20Strike.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXX==',32))
+[ By some miracle, only two miles down the road is a small general store. You refill on petrol and refill your canteen. You purchase a case of coca cola for the road, as well as some unlabeled jerky, nuts and fruit and some fried pork rinds, enough to sustain you until you can make it to Illinois.<br>
+As you pass through the midwest, cities are more developed, more roads to be found and easily enough, you now reach Illinois and in Chicago,'' crowds await you'' as they have kept up with your journey.  <br>
+But as the big city blues await you, Crocker mentions you car needs maintenance. While you are tending to the car, Bud looks around and chases a squirrel and heads to the woods, you realize that your dog is'' running away'', Bud  that has been with you in the good and the bad of this journey has run away. What do you do?<br>
+[[Go after Bud]]
+[[Idc about that runt, he only dragged us down ->Leave Bud]] <br>
+    [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Illinois, 06/19/03]
+  ]]
+  ]
+
+
+:: Title [TItle] {"position":"925,375","size":"100,100"}
+<audio src="https://freepd.com/music/Gothamlicious.mp3" autoplay loop controls></audio>
+
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXX==', 16))
+(text-size:3) [''All Roads 
+May Lead to Home''     ]
+''An interactive story'' 
+ Made by Tristan Magtibay and Eleanor Newman
+ 
+ 
+ 
+  (b4r:"solid")+(b4r-colour:black)+(b4r-size:2)[  [[All Roads May Lead to Home]]  ]
+  
+
+
+:: Ugh... water [ugh-water] {"position":"275,1175","size":"100,100"}
+<audio src="https://freepd.com/music/River%20Meditation.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 22))
+[ Ever the responsible decision, you drink your water while Crocker gets hammered next to you. You're jealous, but you feel refreshed and hydrated-- not throwing up in the bushes. 
+You are able to continue your drive to Idaho.
+As you drive alogn with Crocker now passed out dead asleep next to you, you notice some alarming grey clouds in the distance. A storm approaches.
+You're not sure if your car was built for this weather so you have to make a decision, a hasty one sure, as your mechanic is daydreaming of those women back home, but you trust your gut and make a decision. 
+
+[[Preach Caution and Wait->Wait it out]]
+[[The Goddess Fortuna favors the bold!!!!->Push through]]
+
+
+  [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Idaho, 06/07/03]
+  ]]
+  ]
+
+
+:: Wait it out [wait-it-out] {"position":"425,1325","size":"100,100"}
+<audio src="https://freepd.com/music/The%20Drama.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXX==',22))
+[ A smart decision. You set up a small camp and pull the tarp over the top of the car. No fire tonight, everything is cold and damp. But you are safe as the wind howls around you. You and Crocker tuck yourself in wool blankets and settle in for the night.
+
+Your journey has proven perilous thus far but for now it seems to be smooth sailing.  Well as smooth as it can be,...Until you see smoke curl from under the hood. Clunk. Clunk. Clunk. One look from your mechanic and you know it's serious. Crocker urges you to stop and see what the problem is.
+
+[[Tell the Pretty Boy to Shut Up and Keep Driving ->Keep Driving]]
+[[Stop and check]]
+ 
+  [(align:"==>")+(box:"=====XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[Wyoming, 06/11/03]
+  ]]
+  ]
+
+
+:: Your wife [Wife] {"position":"1175,200","size":"100,100"}
+<audio src="https://freepd.com/music/Isolation%20Waltz.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXX==', 16))
+[
+
+
+Back in Burlington, Bertha Jackson kept to the quiet rhythm of home. Born into a well-to-do Vermont family, she was known for her poise and sharp wit, a woman more accustomed to hosting teas than watching motor oil stain her husband’s hands. Yet she’d always admired Horatio’s restless curiosity—the doctor who dreamed of machines and horizons. While he set off into the uncertain dust of America’s first great road, Bertha remained the still point of his world, tending the house by Lake Champlain, reading every telegraph that carried his name. In the hush between messages, she wondered not just *where* he was—but *who* he was becoming out there.
+
+
+[[Let's go back to adventure->All Roads May Lead to Home]]  
+
+
+
+]
+
+
+:: of course, I'm not that educated [not-that-educated] {"position":"225,650","size":"100,100"}
+<audio src="https://freepd.com/music/Black%20Knight.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 21))
+
+[ ''Huzzah!''
+You successfully start your mission. You are off, with your happy little dog named Bud, your mechanic named Crocker , supplies, adventure in your soul and your handy dandy map.
+
+Starting from San Francisco, and as you head out of California you have two options:
+Head north to Oregon for the longer but surer passage, venturing the Canadian border and the freezing North
+or turn east to Nevada, a shorter route through harsher country where few have survived.
+
+Where are you heading first?
+
+|choices>[
+  [[Head north to Oregon->North to Oregon]]
+  [[Cut east to Nevada->East to Nevada]]
+  [[Back to camp->No, I'm going back to bed]]
+]
+[(align:"==>")+(box:"=======XXX")+(b4r:"solid")+(b4r-colour:black)+(b4r-color:black)[|hud>[San Franciso, 05/29/03]
+  ]]]
+
+
+:: unfortunately [sewell-afterword] {"position":"800,3300","size":"100,100"}
+<audio src="https://freepd.com/music/Bleu.mp3" autoplay loop controls></audio>
+(enchant:?passage, (text-colour:#242424) + (bg:(hsl:0,0.1538,0.949,0.85)) + (align:"===><===")+(box:'==XXXXXXXX==', 21))
+[ Crocker was pushed in the background even though he –repaired broken drive chains, bent axles, stripped gears, and countless tires, modified parts from farm tools and fence wire to keep the car moving, taught Nelson how to handle mechanical strain and cooling management, functioned as navigator, scout and often the one who pushed the Winton out of mud while Jackson steered.
+
+All these bore him ''no material boon''. No financial reward nor notoriety. He went back to steady work but as the assembly line and the mass production of cars came, a premier mechanic like him lost his footing. 
+
+Battling poverty and the hard hours of labor, he died when he was ''30'', possibly from pneumonia, leaving no family nor wealth to speak of and thus was lost in the narrative of the first cross country trip. But he always held onto those memories and kept in contact with Nelson until he passed.
+
+''Maybe Happy Ending??''
+[[All Roads May Lead to Home]] 
+
+]
+
+
+:: StoryScript [script]
+document.addEventListener('DOMContentLoaded', () => {
+  // put a big lime border around the whole page
+  document.body.style.outline = '8px solid lime';
+  // and write a visible message at the top-left
+  const note = document.createElement('div');
+  note.textContent = 'JS is running';
+  note.style.cssText = 'position:fixed;top:8px;left:8px;background:#222;color:#0f0;padding:6px 10px;font:14px monospace;z-index:9999;';
+  document.body.appendChild(note);
+});
+
+
+
+:: StoryStylesheet [stylesheet]
+tw-story[tags~="Wife"] {
+  background: url("https://www.priceypads.com/wp-content/uploads/2023/06/20northmain.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+tw-story[tags~="TItle"] {
+  background: url("https://historicpictoric.com/cdn/shop/products/5172636_16149.jpg?v=1599893183") no-repeat center center fixed;
+  background-size: cover;
+}
+tw-story[tags~="Milk-the-cow"] {
+  background: url("https://images.unsplash.com/photo-1566310203664-bb0828838943?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y293cyUyMGluJTIwZmllbGR8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="Home"] {
+  background: url("https://i.pinimg.com/736x/e4/b3/ce/e4b3ce056fc5d7b915946d217d235867.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+tw-story[tags~="back-to-bed"] {
+  background: url("https://i.pinimg.com/736x/28/d9/15/28d9153e18ba3dac1d171e1841732c7a.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="Motorcycle"] {
+  background: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaGz92smqLIC4GHX6kwT0wSMHo92psuQeW3WeB_DoKNRQdpaGoKoV-g0hdL0ak2HRf1x9Zfms_SFb5lrTNJzRu_f6BBAluyzRsrzoJh2n77e-8QiQ1rHaFwcU5vepGjV58lmFHcI9WMUE/s1600/Lewis01.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+tw-story[tags~="too-smart-for-map"] {
+  background: url("https://ychef.files.bbci.co.uk/1280x720/p03npn3z.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="East-Nevada"] {
+  background: url("https://i.pinimg.com/1200x/5d/03/aa/5d03aa49520b296994ec13bce856ca06.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+tw-story[tags~="Right-Crossroad"] {
+  background: url("https://i.pinimg.com/736x/94/25/42/942542ecea68a53ba6f10d71ec2def5d.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="Party-drink"] {
+  background: url("https://i.pinimg.com/736x/3d/21/e1/3d21e134565aec02ee7d37600dda9697.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+tw-story[tags~="push-through"] {
+  background: url("https://i.pinimg.com/1200x/b3/a8/6c/b3a86c68e49282ecfc3665753186294a.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="keep-driving"] {
+  background: url("https://i.pinimg.com/736x/31/51/d1/3151d12ba07141481ea0757ffaff6c4f.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+tw-story[tags~="improvise-winch"] {
+  background: url("https://i.pinimg.com/1200x/78/67/d1/7867d1b195b4af00e5a780667bcd3856.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="Leave-bud"] {
+  background: url("https://i.pinimg.com/1200x/10/5d/98/105d98e279c25948dc52b53bfdbd45e8.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+
+tw-story[tags~="stop-and-sleep"] {
+  background: url("https://i.pinimg.com/736x/c7/78/be/c778bee916592cb902fa3ddf2898a049.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+tw-story[tags~="Fourth-gear"] {
+  background: url("https://i.pinimg.com/736x/e5/58/60/e558609446a89d5810f8367b2ec5e99c.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="bribe-officer"] {
+  background: url("https://i.pinimg.com/736x/86/be/e0/86bee07e473953711ec802b766356da1.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+tw-story[tags~="bud-afterword"] {
+  background: url("https://i.pinimg.com/736x/16/0d/c4/160dc4ea2996c950c4cf7d831cda6d6e.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="sewell-afterword"] {
+  background: url("https://www.album-online.com/photos/lo/Zjk4NzFkMA/album_alb8586197.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="government-business"] {
+  background: url("https://i.pinimg.com/736x/78/b6/54/78b654d90ff6bcc1f68af580cc0c845c.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="first-gear"] {
+  background: url("https://i.pinimg.com/736x/4f/fc/31/4ffc31145b1fb5b62d737b1bdd7391e1.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="give-in-to-urge"] {
+  background: url("https://i.pinimg.com/736x/f6/f3/1b/f6f31b907f77ed242c064fa922ceef12.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="go-after-bud"] {
+  background: url("https://i.pinimg.com/736x/d9/6a/f0/d96af0291ec9ae7b3cbd74a6a5f4d568.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+tw-story[tags~="dehydration"] {
+  background: url("https://m.media-amazon.com/images/I/81Cpg+41-dL._AC_SX679_.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="call-for-farmers"] {
+  background: url("https://i.pinimg.com/1200x/ee/e4/e6/eee4e6502e65b5a8a266f68a1ba14495.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="stop-and-check"] {
+  background: url("https://i.pinimg.com/1200x/12/55/67/125567202a8dcdd5f974354f6a6c3909.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="wait-it-out"] {
+  background: url("https://i.pinimg.com/1200x/df/fd/5c/dffd5ccbc6a4010746a81073f7d30bf8.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="ugh-water"] {
+  background: url("https://i.pinimg.com/1200x/2a/8e/87/2a8e87b6fda0729841ac7b6d324351dc.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="crossroad-left"] {
+  background: url("https://i.pinimg.com/736x/39/d2/0f/39d20ffaa6ef00bfac42d0b5b007055d.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="north-oregon"] {
+  background: url("https://i.pinimg.com/736x/a3/65/3d/a3653ddbcc782bef2e97f2a74dca2db1.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="not-that-educated"] {
+  background: url("https://oregonwild.org/wp-content/uploads/2025/03/SparksLake.MicahLundstedt-1024x682.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="lets-go"] {
+  background: url("https://i.pinimg.com/736x/75/4e/59/754e59f5747ec14f3150d0f17fb9a1b4.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="car"] {
+  background: url("https://i.pinimg.com/1200x/62/f5/fa/62f5fa9376a7ae99fd817e451e41ac2f.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+tw-story[tags~="pack-bags"] {
+  background: url("https://i.pinimg.com/1200x/a0/a0/5e/a0a05e8062a6d0381612db58faa4186a.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
